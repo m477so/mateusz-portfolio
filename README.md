@@ -1,6 +1,6 @@
 # Mateusz Sojka – DevOps & Cloud Engineer Portfolio
 
-A static, responsive portfolio built with **React + Vite**. No backend, no secrets, ready for **GitHub Pages**.
+A static, responsive portfolio built with **React + Vite**. No backend, no secrets.
 
 ## Features
 - **Cluster-dashboard theme**: sidebar "namespaces" (Overview, Skills = Pods, Experience = Deployments, Projects = Jobs, Credentials = Certificates, Contact = Ingress), hash-routed pages (`#/skills`), so it works on any GitHub Pages path
