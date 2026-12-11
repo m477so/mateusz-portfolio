@@ -255,3 +255,42 @@ body { background: radial-gradient(ellipse at 78% 0%, rgba(50, 108, 229, 0.13), 
 .term-title { letter-spacing: 0.01em; }
 @media (max-width: 700px) { .capability-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 420px) { .capability-grid { grid-template-columns: 1fr; } }
+
+/* Keep the visual treatment above in sync with the selected theme. The
+   cluster-atmosphere block intentionally comes later in this file, so its
+   dark-only values need explicit light-theme counterparts. */
+[data-theme='light'] {
+  --bg: #f4f6fb;
+  --bg-side: #ffffff;
+  --panel: rgba(255, 255, 255, 0.96);
+  --panel-2: #f1f4fa;
+  --border: #dde3ef;
+  --text: #0f172a;
+  --muted: #5b6784;
+  --k8s: #2a5bd0;
+  --accent: #2a5bd0;
+  --ok: #059669;
+  --shadow: 0 14px 30px -22px rgba(30, 41, 80, 0.35);
+  color-scheme: light;
+}
+
+[data-theme='light'] body {
+  background: var(--bg);
+}
+
+[data-theme='light'] .content {
+  background-image: radial-gradient(rgba(83, 105, 145, 0.1) 0.7px, transparent 0.7px);
+}
+
+[data-theme='light'] .sidebar {
+  background: linear-gradient(180deg, #ffffff 0%, #f8faff 100%);
+}
+
+[data-theme='light'] .node-summary {
+  background: linear-gradient(120deg, #eef4ff, #f8faff);
+}
+
+[data-theme='light'] .capability {
+  border-color: rgba(42, 91, 208, 0.16);
+  background: rgba(238, 244, 255, 0.72);
+}
