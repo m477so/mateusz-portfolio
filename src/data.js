@@ -13,7 +13,7 @@ export const profile = {
 }
 
 export const stats = [
-  { value: 30, suffix: '%', label: 'AWS Cloud Infrastructure & Automation' },
+  { value: 30, suffix: '%', label: 'reduction in monthly AWS cloud costs' },
   { value: 7, suffix: '+', label: 'years in IT & engineering (since 2019)' },
   { value: 4, suffix: '', label: 'industry certifications' },
 ]
