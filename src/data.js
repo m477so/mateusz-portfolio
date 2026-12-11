@@ -23,12 +23,12 @@ export const skills = [
     { name: 'AWS', label: 'Primary' }, { name: 'Amazon EKS', label: 'Hands-on' }, { name: 'Amazon EC2', label: 'Hands-on' }, { name: 'Amazon RDS', label: 'Hands-on' }, { name: 'Amazon VPC', label: 'Hands-on' }, { name: 'AWS Lambda', label: 'Hands-on' }, { name: 'Amazon S3', label: 'Hands-on' }, { name: 'GCP', label: 'Experience' }, { name: 'Microsoft Azure', label: 'Experience' },
   ] },
   { id: 'containers', icon: '⬡', title: 'Containers & Orchestration', blurb: 'Containerization and orchestration of distributed applications and microservices.', items: ['Kubernetes', 'Docker', 'Helm'].map((name) => ({ name, label: 'Hands-on' })) },
-  { id: 'iac', icon: '⌘', title: 'Infrastructure & CI/CD', blurb: 'Automating infrastructure provisioning, configuration management and software delivery.', items: [
-    { name: 'Terraform', label: 'Primary IaC' }, { name: 'AWS CloudFormation', label: 'Hands-on' }, { name: 'GitHub Actions', label: 'Hands-on' }, { name: 'AWS CodePipeline', label: 'Hands-on' }, { name: 'AWS CodeCommit', label: 'Experience' },
+  { id: 'iac', icon: '⌘', title: 'Infrastructure, CI/CD & Source Control', blurb: 'Automating infrastructure provisioning, configuration management, software delivery and source control workflows.', items: [
+    { name: 'Terraform', label: 'Primary IaC' }, { name: 'AWS CloudFormation', label: 'Hands-on' }, { name: 'GitHub Actions', label: 'Experience' }, { name: 'AWS CodePipeline', label: 'Hands-on' }, { name: 'AWS CodeCommit', label: 'Hands-on' },
   ] },
-  { id: 'monitoring', icon: '◔', title: 'Monitoring & Observability', blurb: 'Monitoring, logging and observability to maintain reliable production environments and accelerate incident resolution.', items: ['Datadog', 'Grafana', 'Amazon CloudWatch'].map((name) => ({ name, label: 'Experience' })) },
+  { id: 'monitoring', icon: '◔', title: 'Monitoring & Observability', blurb: 'Monitoring, logging and observability to maintain reliable production environments and accelerate incident resolution.', items: ['Datadog', 'Grafana', 'Amazon CloudWatch'].map((name) => ({ name, label: name === 'Grafana' ? 'Experience' : 'Hands-on' })) },
   { id: 'scripting', icon: '>_', title: 'Scripting & Systems', blurb: 'Automating operational workflows, managing Linux environments and building tools to eliminate repetitive tasks.', items: ['Linux', 'Bash', 'Python'].map((name) => ({ name, label: 'Hands-on' })) },
-  { id: 'data', icon: '▤', title: 'Databases & Data Services', blurb: 'Working with relational and document-oriented databases across cloud and self-managed environments.', items: ['MySQL', 'MariaDB', 'MongoDB', 'Amazon DocumentDB'].map((name) => ({ name, label: 'Experience' })) },
+  { id: 'data', icon: '▤', title: 'Databases & Data Services', blurb: 'Working with relational and document-oriented databases across cloud and self-managed environments.', items: ['MySQL', 'MariaDB', 'MongoDB', 'Amazon DocumentDB'].map((name) => ({ name, label: 'Hands-on' })) },
 ]
 
 export const experience = [
